@@ -21,6 +21,7 @@ Given the information {information} about a person, I want to create:
     llm = ChatOpenAI(temperature=0, model="gpt-5")
     chain = summary_prompt_template | llm
     response = chain.invoke(input={"information": information})
+    print(response.content)
 
 if __name__ == "__main__":
     main()
